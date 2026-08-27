@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — TutorAI</title>
+  <style>
+    :root {
+      --ink: #14201a;
+      --muted: #4a5c52;
+      --bg: #f7f9f7;
+      --card: #ffffff;
+      --accent: #0b6e4f;
+      --line: #d7e3db;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #eef5f1 0%, var(--bg) 28%, var(--bg) 100%);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 2.15rem);
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+      font-weight: 700;
+    }
+    .meta {
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 2rem 0 0.65rem;
+      color: var(--accent);
+    }
+    p, li { font-size: 1.02rem; }
+    p { margin: 0 0 0.9rem; }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.2rem;
+    }
+    li { margin-bottom: 0.4rem; }
+    a { color: var(--accent); }
+    .note {
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-size: 0.92rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      margin: 1rem 0 1.5rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="brand">TutorAI</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: August 28, 2026</p>
+      <p class="meta">App: TutorAI (Android package <code>com.tutorai.fees</code>) · Developer: TutorAI</p>
+    </header>
+
+    <p class="note">
+      This policy describes how TutorAI handles information when you use the TutorAI mobile app for tuition fee tracking, reminders, and related institute tools.
+    </p>
+
+    <h2>1. Who we are</h2>
+    <p>
+      TutorAI (“we”, “us”) is the developer of the TutorAI app. The app helps tutors and coaching institutes track students, fees, attendance, and related workflows.
+    </p>
+
+    <h2>2. Information we collect</h2>
+    <p>Depending on how you use the app, we may process:</p>
+    <ul>
+      <li><strong>Account information</strong> — email address and authentication credentials used to sign in.</li>
+      <li><strong>Institute / profile information</strong> — institute or profile name and related settings you enter.</li>
+      <li><strong>Student and fee data you enter</strong> — student names, phone numbers, fee amounts and status, attendance, and similar records you add so the app can run fee collection features.</li>
+      <li><strong>Optional device permissions</strong> — microphone (voice fee commands), camera, and photo library access (scanning fee registers or receipts via OCR). These are requested only when you use those features; we do not access them without your permission.</li>
+      <li><strong>Technical / service data</strong> — information needed to operate authentication, sync, and server features (for example session tokens and timestamps).</li>
+    </ul>
+    <p>
+      We do not require access to your contacts, precise location, or SMS inbox for core fee tracking. Parent reminders may use channels you choose (such as sharing a message yourself).
+    </p>
+
+    <h2>3. How we use information</h2>
+    <p>We use the information above to:</p>
+    <ul>
+      <li>Create and secure your account</li>
+      <li>Store and sync your institute, student, fee, and attendance data</li>
+      <li>Provide fee collection features (dues views, reminders, UPI share helpers, day-close tools, and related screens)</li>
+      <li>Power optional AI features (for example voice parsing, OCR, or briefings) when those server functions are enabled</li>
+      <li>Maintain, secure, and improve the service</li>
+    </ul>
+    <p>We do <strong>not</strong> sell your personal data.</p>
+
+    <h2>4. Backend and AI processing</h2>
+    <ul>
+      <li><strong>Supabase</strong> — used for authentication and database storage of app data you create.</li>
+      <li><strong>Google Gemini (server-side)</strong> — when TutorAI Edge Functions are configured and you use AI features, relevant prompts or images you submit for that feature may be processed by Gemini on the server to return results (for example parsing voice text or reading a register photo). Processing is for providing the feature you requested.</li>
+    </ul>
+    <p>
+      Service providers process data only as needed to run these services under their own terms and security practices.
+    </p>
+
+    <h2>5. Data sharing</h2>
+    <p>We share personal data only:</p>
+    <ul>
+      <li>With infrastructure providers that host auth, database, and Edge Functions (currently Supabase) and AI providers used server-side when AI features are invoked</li>
+      <li>If required by law, regulation, or valid legal process</li>
+      <li>To protect the rights, safety, or integrity of users or the service</li>
+    </ul>
+    <p>We do not sell personal information or share it for third-party advertising.</p>
+
+    <h2>6. Data retention</h2>
+    <p>
+      We retain account and institute data while your account remains active, and as needed to provide the service. You may request deletion of your account and associated data by contacting us (see Contact). Some records may be retained for a limited time where required for security, abuse prevention, or legal obligations.
+    </p>
+
+    <h2>7. Security</h2>
+    <p>
+      We use industry-standard measures appropriate to an app of this type, including authenticated access and hosted database controls via our backend provider. No method of transmission or storage is 100% secure; please use a strong password and protect your device.
+    </p>
+
+    <h2>8. Children’s privacy</h2>
+    <p>
+      TutorAI is intended for tutors and institute operators (adults). Student information is entered by the tutor for educational fee management. The app is not directed at children for self-registration. If you believe we have collected data inappropriately, contact us and we will take appropriate steps.
+    </p>
+
+    <h2>9. Your choices</h2>
+    <ul>
+      <li>You can edit or delete student and fee records you entered within the app (subject to product capabilities).</li>
+      <li>You can deny or revoke microphone, camera, or photo permissions in system settings; related optional features will not work without them.</li>
+      <li>You can request account-related deletion via the contact method below.</li>
+    </ul>
+
+    <h2>10. International processing</h2>
+    <p>
+      Data may be processed in the countries where our service providers operate. By using the app, you understand that your information may be transferred to and processed in those locations as needed to provide the service.
+    </p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. The “Effective date” at the top will be revised when changes are posted. Continued use of the app after an update means you accept the revised policy.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+      For privacy questions or deletion requests, contact us at
+      <a href="mailto:privacy@tutorai.app">privacy@tutorai.app</a>,
+      or use the developer email listed on the TutorAI Google Play Store listing.
+    </p>
+
+    <footer>
+      © 2026 TutorAI · Privacy Policy for com.tutorai.fees
+    </footer>
+  </main>
+</body>
+</html>
